@@ -1,0 +1,108 @@
+10/17/23 11:18 AM Collections Report with Demographics By Account Page 1
+Intermountain Medical Holdings Nevada, Inc
+
+Selections:
+Responsible Party Type:  Guarantor only
+Next Action List:  FINALADD,COLLADJ,L-ZCOLL,REVACCT
+
+Collection
+
+Responsible Party: Guarantor Days before Collections: 1
+Morrison, Michelle L Date Entered Collections: 08/10/2023
+Collection Balance: 132.00 Last Payment: 03/07/2023 25.00
+Priority: Medium Promise:
+
+Account
+
+Account: 2833 Guarantor: Morrison, Michelle L
+Last Statement: 07/16/2023 132.00
+Resp. Party UC: 0.00 Overpaid Charges: 0.00
+
+Guarantor
+
+Morrison, Michelle L Home Ph: DOB: 02/04/1978
+7801 Quill Gordon ave Work Ph: Sex: F
+Las Vegas, NV  89149 Mobile Ph: (702) 279-7427 Marital: Married
+SSN: 530-23-6252 Emp Status: Employed
+EMS Training Ctr Of So. NV
+
+Insurance Subscriber Claim Member ID
+
+Aetna Health Care Morrison, Michelle L Morrison, Michelle L   W266128102
+PO BOX 14079 7801 Quill Gordon ave
+Lexington, KY  40512-4079 Las Vegas, NV  89149
+Auth Ph: Home Ph:
+Bus Ph: (888) 632-3862 Work Ph:
+Fax Ph: (859) 455-8650 Emp Status: Employed
+EMS Training Ctr Of So. NV
+SSN: 530-23-6252
+
+Blue Cross Blue Shield Of NV Morrison, Michelle L Morrison, Michelle L   YFY412M51381
+PO Box 5747 7801 Quill Gordon ave
+Denver, CO  80217-5747 Las Vegas, NV  89149
+Auth Ph: (800) 495-2583 Home Ph:
+Bus Ph: (888) 817-3717 Work Ph:
+Fax Ph: Emp Status: Employed
+EMS Training Ctr Of So. NV
+SSN: 530-23-6252
+
+Definity Health Morrison, Michelle L Morrison, Michelle L   800833815
+P.O. BOX 740810 7801 Quill Gordon ave
+Atlanta, GA  30374-0810 Las Vegas, NV  89149
+Auth Ph: (866) 333-4648 Home Ph:
+Bus Ph: Work Ph:
+Fax Ph: Emp Status: Employed
+EMS Training Ctr Of So. NV
+SSN: 530-23-6252
+
+Health Plan of Nevada MORRISON, CHAD Morrison, Michelle L   03020388501
+Po Box 15645 1821 HERMITAGE DR
+Las Vegas, NV  89114-5645 Las Vegas, NV  89108
+Auth Ph: (702) 242-7300 Home Ph: (702) 812-6596
+Bus Ph: Work Ph:
+Fax Ph: Emp Status: Employed
+QUANTUM GLASS
+SSN:10/17/23 11:18 AM Collections Report with Demographics By Account Page 2
+Intermountain Medical Holdings Nevada, Inc
+
+HEALTH PLAN OF NEVADA POS MORRISON, CHAD Morrison, Michelle L   03020388501
+PO BOX 15645 1821 HERMITAGE DR
+Las Vegas, NV  89114-5645 Las Vegas, NV  89108
+Auth Ph: Home Ph: (702) 812-6596
+Bus Ph: Work Ph:
+Fax Ph: Emp Status: Employed
+QUANTUM GLASS
+SSN:
+
+HPN SOLUTIONS Morrison, Michelle L Morrison, Michelle L   03020388501
+PO BOX 15645 7801 Quill Gordon ave
+Las Vegas, NV  89114 Las Vegas, NV  89149
+Auth Ph: Home Ph:
+Bus Ph: Work Ph:
+Fax Ph: Emp Status: Employed
+EMS Training Ctr Of So. NV
+SSN: 530-23-6252
+
+UMR Morrison, Michelle L Morrison, Michelle L   530236252
+PO BOX 375 7801 Quill Gordon ave
+Pueblo, CO  81002 Las Vegas, NV  89149
+Auth Ph: (800) 842-8610 Home Ph:
+Bus Ph: Work Ph:
+Fax Ph: Emp Status: Employed
+EMS Training Ctr Of So. NV
+SSN: 530-23-6252
+
+Patient
+
+Morrison, Michelle L Home Ph: DOB: 02/04/1978
+7801 Quill Gordon ave Work Ph: Sex: F
+Las Vegas, NV  89149 Mobile Ph: (702) 279-7427 Marital: Married
+SSN: 530-23-6252 Emp Status: Employed Rel to Guar: Self
+EMS Training Ctr Of So. NV
+
+Date of Svc Patient Provider Encounter Age (Days) Balance
+08/31/2021 Morrison, Michelle L Ceballos, Sonia MD 2006639 270 132.00
+
+Collection Action History
+08/10/2023  Manual Add To Collections
+(pmondloch)
